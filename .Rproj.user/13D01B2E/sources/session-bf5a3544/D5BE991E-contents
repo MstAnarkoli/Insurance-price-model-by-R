@@ -22,6 +22,7 @@ Age, sex, region, BMI,smoking status, exercise level, chronic conditions, previo
 -   broom
 -   scales
 -   viridis
+-   skimr
 
 #### Project Structure
 

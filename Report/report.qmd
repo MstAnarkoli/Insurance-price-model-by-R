@@ -12,6 +12,7 @@ library(ggplot2)
 library(ggrepel)
 library(scales)
 library(viridis)
+library(skimr)
 
 # Load data
 df <- read_csv("../data/insurance_costs.csv")
