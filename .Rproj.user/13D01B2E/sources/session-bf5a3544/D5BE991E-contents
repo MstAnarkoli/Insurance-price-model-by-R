@@ -24,10 +24,6 @@ Age, sex, region, BMI,smoking status, exercise level, chronic conditions, previo
 -   viridis
 -   skimr
 
-#### Project Structure
-
-project/ │ ├── data/ │ └── insurance_costs.csv │ ├── scripts/ │ ├── 01_load_data.R │ ├── 02_clean_data.R │ ├── 03_eda.R │ └── 04_models.R │ ├── figures/ │ └── (all generated plots and visualizations) │ ├── reports/ │ └── report.qmd │ └── README.md
-
 #### How to run
 
 -   Clone the repository
