@@ -24,7 +24,6 @@ Age, sex, region, BMI,smoking status, exercise level, chronic conditions, previo
 -   viridis
 -   skimr
 
-
 #### How to run
 
 -   Clone the repository
