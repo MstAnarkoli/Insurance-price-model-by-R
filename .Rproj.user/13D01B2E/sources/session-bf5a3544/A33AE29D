@@ -1,0 +1,32 @@
+{
+    "id": "A33AE29D",
+    "path": "~/R assignment/R individual assignment/Report/report.qmd",
+    "project_path": "Report/report.qmd",
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1776756910453.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "7,17",
+        "scrollLine": "2",
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "docOutlineVisible": "0",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "4391:3006",
+        "last_setup_crc32": "bf5a35449789cf98"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1777161304,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1777161304292,
+    "read_only": false,
+    "read_only_alternatives": []
+}
